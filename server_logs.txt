@@ -1,0 +1,9 @@
+2026-01-15 08:00:00 INFO Server started
+2026-01-15 08:02:00 DEBUG Health check passed
+2026-01-15 08:05:00 WARNING High memory usage
+2026-01-15 08:06:00 ERROR Database connection timeout
+2026-01-15 08:07:00 INFO Retry scheduled
+malformed legacy record
+2026-01-15 08:10:00 CRITICAL Disk capacity exhausted
+2026-01-15 08:12:00 ERROR Failed to write audit log
+2026-01-15 08:15:00 INFO Recovery completed
